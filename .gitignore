@@ -1,0 +1,38 @@
+# ============================================
+# Root .gitignore for Cortexa.ai
+# ============================================
+
+# --- Environment secrets (CRITICAL) ---
+# These files contain API keys and must NEVER be committed.
+.env
+.env.local
+.env.production
+
+# --- Node.js ---
+node_modules/
+dist/
+build/
+
+# --- Database ---
+*.db
+*.sqlite3
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- OS files ---
+desktop.ini
