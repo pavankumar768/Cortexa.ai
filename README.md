@@ -97,7 +97,7 @@ Cortexa/
 ```
 
 ---
-
+<img width="940" height="1301" alt="image" src="https://github.com/user-attachments/assets/bc05ca57-a2a6-47e7-9be4-9d8b47aa8bef" />
 ## Security Notes
 
 - **API keys** are stored only in `.env` (gitignored). They never reach the frontend.
